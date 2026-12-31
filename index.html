@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@lordreynard — Economía, Poder Soberano &amp; Geopolítica</title>
+  <meta
+    name="description"
+    content="Inteligencia macroeconómica y análisis geopolítico independiente por @lordreynard. Globo estratégico 3D, simulador de shocks y despachos semanales."
+  />
+  <meta name="author" content="@lordreynard" />
+  <meta name="theme-color" content="#07090D" />
+  <link rel="canonical" href="https://lordreynard.vercel.app/" />
+
+  <!-- Favicon & Web App Manifest -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Open Graph (LinkedIn, WhatsApp, Facebook, Telegram, Discord) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="@lordreynard" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:url" content="https://lordreynard.vercel.app/" />
+  <meta property="og:title" content="@lordreynard — Economía, Poder Soberano &amp; Geopolítica" />
+  <meta
+    property="og:description"
+    content="Inteligencia macroeconómica independiente, globo geopolítico 3D interactivo, simulador de shocks soberanos y despachos semanales."
+  />
+  <meta property="og:image" content="https://lordreynard.vercel.app/og-image.jpg" />
+  <meta property="og:image:secure_url" content="https://lordreynard.vercel.app/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="@lordreynard — Economía, Poder Soberano y Geopolítica" />
+
+  <!-- X / Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@lordreynard" />
+  <meta name="twitter:creator" content="@lordreynard" />
+  <meta name="twitter:title" content="@lordreynard — Economía, Poder Soberano &amp; Geopolítica" />
+  <meta
+    name="twitter:description"
+    content="Inteligencia macroeconómica independiente, globo geopolítico 3D interactivo y simulador de shocks soberanos."
+  />
+  <meta name="twitter:image" content="https://lordreynard.vercel.app/og-image.jpg" />
+  <meta name="twitter:image:alt" content="@lordreynard — Economía, Poder Soberano y Geopolítica" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "@lordreynard",
+      "url": "https://lordreynard.vercel.app/",
+      "description": "Inteligencia macroeconómica y análisis geopolítico independiente por @lordreynard.",
+      "author": {
+        "@type": "Person",
+        "name": "@lordreynard",
+        "jobTitle": "Economist & Geopolitical Strategist",
+        "sameAs": ["https://x.com/lordreynard"]
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Reading Progress Hairline -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Subtle Ambient Grid & Atmospheric Glow -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-bg__grid"></div>
+    <div class="ambient-bg__orb ambient-bg__orb--crimson"></div>
+    <div class="ambient-bg__orb ambient-bg__orb--gold"></div>
+  </div>
+
+  <!-- Continuous Kinetic Macro Tape -->
+  <div class="marquee-bar" role="region" aria-label="Cinta de indicadores macroeconómicos">
+    <div class="marquee-bar__live">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span class="mono-xs">REYNARD TERMINAL</span>
+    </div>
+    <div class="marquee-track" aria-hidden="false">
+      <div class="marquee-content" id="marquee-content">
+        <span class="tape-item"><b>US 10Y</b> 4.31% <em class="pos">+5bp</em></span>
+        <span class="tape-sep">•</span>
+        <span class="tape-item"><b>BRENT</b> $79.20 <em class="pos">+1.4%</em></span>
+        <span class="tape-sep">•</span>
+        <span class="tape-item"><b>XAU/USD</b> $2,762 <em class="pos">+0.9%</em></span>
+        <span class="tape-sep">•</span>
+        <span class="tape-item"><b>DXY</b> 103.80 <em class="neg">-0.2%</em></span>
+        <span class="tape-sep">•</span>
+        <span class="tape-item"><b>EUR/USD</b> 1.074 <em class="neg">-0.3%</em></span>
+        <span class="tape-sep">•</span>
+        <span class="tape-item"><b>BALTIC DRY</b> 1,894 <em class="pos">+3.1%</em></span>
+        <span class="tape-sep">•</span>
+        <span class="tape-item"><b>GPR INDEX</b> 146.2 <em class="warn">ELEVADO</em></span>
+        <span class="tape-sep">•</span>
+        <span class="tape-item"><b>COPPER</b> $4.42/lb <em class="pos">+1.8%</em></span>
+        <span class="tape-sep">•</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Glassmorphic Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="@lordreynard inicio">
+        <span class="brand__emblem" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 42 42" fill="none">
+            <circle cx="21" cy="21" r="19.5" stroke="url(#goldGrad)" stroke-width="1.2" opacity="0.7" />
+            <ellipse cx="21" cy="21" rx="9.5" ry="19.5" stroke="currentColor" stroke-width="0.75" opacity="0.2" />
+            <line x1="2" y1="21" x2="40" y2="21" stroke="currentColor" stroke-width="0.75" opacity="0.2" />
+            <path d="M12 12L17.4 16.4H24.6L30 12L28.1 22.6L21 31.6L13.9 22.6L12 12Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M17.4 16.4L21 23.8L24.6 16.4" stroke="url(#goldGrad)" stroke-width="1.4" stroke-linejoin="round" />
+            <circle cx="21" cy="31.2" r="2" fill="var(--crimson)" />
+            <defs>
+              <linearGradient id="goldGrad" x1="4" y1="4" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#E4C47C" />
+                <stop offset="1" stop-color="#E0463F" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand__copy">
+          <span class="brand__name">@lordreynard</span>
+          <span class="brand__sub mono-xs" data-i18n="brandSub">ECONOMISTA · GEOPOLÍTICA</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#globe-theatre" data-i18n="navGlobe">Radar 3D</a>
+        <a href="#simulator" data-i18n="navSim">Simulador Macro</a>
+        <a href="#dispatches" data-i18n="navDispatches">Despachos</a>
+        <a href="#bento" data-i18n="navFramework">Tesis</a>
+        <a href="#advisory" data-i18n="navAdvisory">Briefings</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="pill-control" id="lang-toggle" aria-label="Cambiar idioma">
+          <span id="lang-label">EN</span>
+        </button>
+        <button type="button" class="pill-control" id="theme-toggle" aria-label="Cambiar tema visual" aria-pressed="true">
+          <svg class="ic-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="ic-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#subscribe" class="btn btn--gold btn--sm magnetic" data-i18n="ctaSubscribe">Suscribirse</a>
+        <button type="button" class="burger" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-drawer__nav">
+        <a href="#globe-theatre" data-i18n="navGlobe">Radar 3D</a>
+        <a href="#simulator" data-i18n="navSim">Simulador Macro</a>
+        <a href="#dispatches" data-i18n="navDispatches">Despachos</a>
+        <a href="#bento" data-i18n="navFramework">Tesis</a>
+        <a href="#advisory" data-i18n="navAdvisory">Briefings</a>
+        <a href="#subscribe" class="btn btn--gold" data-i18n="ctaSubscribe">Suscribirse</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO: Editorial Statement + Interactive 3D Canvas Globe -->
+    <section class="hero" id="globe-theatre">
+      <div class="container hero__layout">
+        <div class="hero__left">
+          <div class="kicker reveal">
+            <span class="kicker__dot"></span>
+            <span class="mono-xs" data-i18n="heroKicker">INTELIGENCIA MACROECONÓMICA &amp; ESTRATEGIA SOBERANA</span>
+          </div>
+
+          <h1 class="hero__headline reveal reveal--delay-1">
+            <span class="line-mask"><span data-i18n="heroLine1">Donde el capital</span></span>
+            <span class="line-mask"><span data-i18n="heroLine2">choca con la <em>geografía</em></span></span>
+            <span class="line-mask"><span data-i18n="heroLine3">del poder global.</span></span>
+          </h1>
+
+          <p class="hero__sub reveal reveal--delay-2" data-i18n="heroSub">
+            Análisis independiente de <strong>@lordreynard</strong>. Conectamos deuda soberana, liquidez monetaria, cuellos de botella energéticos y estrategia marítima para anticipar cambios de régimen antes que el consenso.
+          </p>
+
+          <div class="hero__actions reveal reveal--delay-3">
+            <a href="#simulator" class="btn btn--gold magnetic">
+              <span data-i18n="heroBtnSim">Probar Simulador de Shocks</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+            </a>
+            <a href="#dispatches" class="btn btn--glass magnetic" data-i18n="heroBtnRead">Leer Despachos</a>
+          </div>
+
+          <div class="hero-kpis reveal reveal--delay-4">
+            <div class="kpi-item">
+              <div class="kpi-val"><span class="counter" data-target="148">0</span><span>+</span></div>
+              <div class="kpi-lbl mono-xs" data-i18n="kpi1">DESPACHOS PUBLICADOS</div>
+            </div>
+            <div class="kpi-item">
+              <div class="kpi-val"><span class="counter" data-target="42">0</span></div>
+              <div class="kpi-lbl mono-xs" data-i18n="kpi2">ECONOMÍAS SOBERANAS</div>
+            </div>
+            <div class="kpi-item">
+              <div class="kpi-val"><span class="counter" data-target="6">0</span><span>/6</span></div>
+              <div class="kpi-lbl mono-xs" data-i18n="kpi3">CORREDORES CRÍTICOS</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Interactive Canvas Globe Stage -->
+        <div class="globe-stage reveal reveal--delay-2">
+          <div class="globe-shell spotlight-card">
+            <div class="globe-shell__hud-top">
+              <div class="hud-badge">
+                <span class="live-dot"></span>
+                <span class="mono-xs" data-i18n="globeTitle">GLOBO GEOPOLÍTICO INTERACTIVO 3D</span>
+              </div>
+              <span class="mono-xs muted" data-i18n="globeHint">ARRASTRA PARA ROTAR</span>
+            </div>
+
+            <div class="globe-canvas-wrap">
+              <canvas id="globe-canvas" width="540" height="540" aria-label="Globo terráqueo 3D interactivo con rutas comerciales y nodos geopolíticos"></canvas>
+              <div class="globe-reticle" aria-hidden="true"></div>
+            </div>
+
+            <!-- Region Selector Pills -->
+            <div class="theatre-pills" role="tablist" aria-label="Regiones estratégicas">
+              <button type="button" class="theatre-pill is-active" data-region="hormuz" role="tab" aria-selected="true">Ormuz / MENA</button>
+              <button type="button" class="theatre-pill" data-region="taiwan" role="tab" aria-selected="false">Indo-Pacífico</button>
+              <button type="button" class="theatre-pill" data-region="europe" role="tab" aria-selected="false">Europa</button>
+              <button type="button" class="theatre-pill" data-region="americas" role="tab" aria-selected="false">EE. UU. / T-Bills</button>
+              <button type="button" class="theatre-pill" data-region="latam" role="tab" aria-selected="false">Cono Sur / Litio</button>
+            </div>
+
+            <!-- Floating Dossier Readout -->
+            <div class="globe-dossier" id="globe-dossier" aria-live="polite">
+              <div class="globe-dossier__row">
+                <span class="risk-chip risk-chip--high" id="dossier-risk">RIESGO: ALTO · 84/100</span>
+                <span class="mono-xs muted" id="dossier-coords">26.6°N · 56.2°E</span>
+              </div>
+              <h2 class="globe-dossier__title" id="dossier-title">Estrecho de Ormuz y Tránsito Energético</h2>
+              <p class="globe-dossier__desc" id="dossier-desc">
+                El 21% del consumo global de petróleo líquido transita este cuello de botella. Los seguros marítimos de guerra reprecian tensiones semanas antes que la curva de futuros.
+              </p>
+              <div class="globe-dossier__metrics" id="dossier-metrics"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOVELTY: Interactive Geoeconomic Shock Simulator -->
+    <section class="section" id="simulator">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="mono-xs gold-text" data-i18n="simKicker">LABORATORIO INTERACTIVO · MODELO DE RÉGIMEN</span>
+            <h2 class="section-title" data-i18n="simTitle">Simulador de Shocks Geoeconómicos</h2>
+          </div>
+          <p class="section-desc" data-i18n="simDesc">
+            Ajusta variables geopolíticas y fiscales o activa un escenario histórico para simular en tiempo real su impacto en la curva de tasas, inflación, oro y estrés soberano.
+          </p>
+        </div>
+
+        <!-- Scenario Presets -->
+        <div class="preset-bar reveal">
+          <span class="mono-xs muted" data-i18n="simPresetsLabel">ESCENARIOS RÁPIDOS:</span>
+          <button type="button" class="preset-btn is-active" data-preset="baseline" data-i18n="presetBase">Base Multipolar 2026</button>
+          <button type="button" class="preset-btn" data-preset="hormuz" data-i18n="presetHormuz">Shock Energético Ormuz</button>
+          <button type="button" class="preset-btn" data-preset="tariffs" data-i18n="presetTariffs">Guerra Arancelaria +25%</button>
+          <button type="button" class="preset-btn" data-preset="fiscal" data-i18n="presetFiscal">Dominancia Fiscal G7</button>
+        </div>
+
+        <div class="simulator-grid reveal">
+          <!-- Left: Interactive Sliders -->
+          <div class="sim-panel spotlight-card">
+            <div class="sim-panel__head">
+              <span class="mono-xs gold-text" data-i18n="simInputsTitle">VECTORES DE PRESIÓN</span>
+              <button type="button" class="text-btn mono-xs" id="sim-reset" data-i18n="simReset">REINICIAR</button>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-row">
+                <label for="sl-energy" data-i18n="slEnergy">Disrupción Energética &amp; Rutas</label>
+                <span class="mono-xs gold-text" id="val-energy">45</span>
+              </div>
+              <input type="range" id="sl-energy" min="0" max="100" value="45" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-row">
+                <label for="sl-fiscal" data-i18n="slFiscal">Déficit Fiscal &amp; Emisión Soberana</label>
+                <span class="mono-xs gold-text" id="val-fiscal">62</span>
+              </div>
+              <input type="range" id="sl-fiscal" min="0" max="100" value="62" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-row">
+                <label for="sl-trade" data-i18n="slTrade">Fragmentación Comercial &amp; Aranceles</label>
+                <span class="mono-xs gold-text" id="val-trade">54</span>
+              </div>
+              <input type="range" id="sl-trade" min="0" max="100" value="54" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-row">
+                <label for="sl-monetary" data-i18n="slMonetary">Diversificación de Reservas / Desdolarización</label>
+                <span class="mono-xs gold-text" id="val-monetary">48</span>
+              </div>
+              <input type="range" id="sl-monetary" min="0" max="100" value="48" />
+            </div>
+
+            <div class="verdict-box">
+              <div class="verdict-box__head">
+                <span class="mono-xs muted" data-i18n="simRegimeLabel">RÉGIMEN DETECTADO</span>
+                <span class="risk-chip" id="sim-regime-badge">REFLACIÓN ESTRATÉGICA</span>
+              </div>
+              <p class="verdict-box__text" id="sim-verdict">
+                Presión moderada sobre cadenas de suministro y déficits persistentes sostienen primas por plazo elevadas; ventaja relativa en activos reales, energía y liquidez de corta duración.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Live Animated Yield Curve & Output Matrix -->
+          <div class="sim-visual spotlight-card">
+            <div class="sim-panel__head">
+              <div>
+                <span class="mono-xs gold-text" data-i18n="simCurveTitle">CURVA SOBERANA PROYECTADA (US TREASURY VS BASE)</span>
+              </div>
+              <div class="curve-legend mono-xs">
+                <span><i class="dot-base"></i>Base</span>
+                <span><i class="dot-sim"></i>Simulada</span>
+              </div>
+            </div>
+
+            <div class="curve-wrap">
+              <svg id="yield-svg" viewBox="0 0 560 220" role="img" aria-label="Gráfico dinámico de curva de rendimientos soberanos">
+                <defs>
+                  <linearGradient id="curveArea" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#D6B26E" stop-opacity="0.32" />
+                    <stop offset="100%" stop-color="#D6B26E" stop-opacity="0.0" />
+                  </linearGradient>
+                </defs>
+                <!-- Horizontal Grid -->
+                <g class="chart-grid" stroke="currentColor" stroke-width="0.7" opacity="0.14">
+                  <line x1="42" y1="26" x2="540" y2="26" />
+                  <line x1="42" y1="72" x2="540" y2="72" />
+                  <line x1="42" y1="118" x2="540" y2="118" />
+                  <line x1="42" y1="164" x2="540" y2="164" />
+                </g>
+                <!-- Y-axis labels -->
+                <g class="chart-labels" fill="currentColor" opacity="0.5">
+                  <text x="8" y="30">6.5%</text>
+                  <text x="8" y="76">5.0%</text>
+                  <text x="8" y="122">3.5%</text>
+                  <text x="8" y="168">2.0%</text>
+                </g>
+                <!-- Baseline dashed path -->
+                <path id="curve-base" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.38" />
+                <!-- Simulated area & stroke -->
+                <path id="curve-fill" fill="url(#curveArea)" />
+                <path id="curve-sim" fill="none" stroke="var(--gold)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                <!-- Interactive points -->
+                <g id="curve-dots"></g>
+                <!-- X-axis Tenors -->
+                <g class="chart-labels" fill="currentColor" opacity="0.65">
+                  <text x="48" y="198">3M</text>
+                  <text x="148" y="198">2Y</text>
+                  <text x="256" y="198">5Y</text>
+                  <text x="382" y="198">10Y</text>
+                  <text x="512" y="198">30Y</text>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Live Macro Output Gauges -->
+            <div class="sim-outputs">
+              <div class="sim-stat">
+                <span class="mono-xs muted" data-i18n="outCpi">INFLACIÓN PROYECTADA</span>
+                <strong id="out-cpi">3.1%</strong>
+                <div class="mini-bar"><i id="bar-cpi"></i></div>
+              </div>
+              <div class="sim-stat">
+                <span class="mono-xs muted" data-i18n="outGold">ORO OBJETIVO (12M)</span>
+                <strong id="out-gold">$2,940</strong>
+                <div class="mini-bar"><i id="bar-gold"></i></div>
+              </div>
+              <div class="sim-stat">
+                <span class="mono-xs muted" data-i18n="outSpread">PENDIENTE 2s10s</span>
+                <strong id="out-spread">+38 bps</strong>
+                <div class="mini-bar"><i id="bar-spread"></i></div>
+              </div>
+              <div class="sim-stat">
+                <span class="mono-xs muted" data-i18n="outStress">ÍNDICE DE ESTRÉS</span>
+                <strong id="out-stress">64 / 100</strong>
+                <div class="mini-bar"><i id="bar-stress"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DISPATCHES: Editorial Research & Slide-Over Reader -->
+    <section class="section" id="dispatches">
+      <div class="container">
+        <div class="section-header section-header--row reveal">
+          <div>
+            <span class="mono-xs gold-text" data-i18n="dispKicker">PUBLICACIONES SELECCIONADAS</span>
+            <h2 class="section-title" data-i18n="dispTitle">Despachos &amp; Notas de Investigación</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filtrar despachos por categoría">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="fAll">Todos</button>
+            <button type="button" class="filter-pill" data-filter="geopolitics" role="tab" aria-selected="false" data-i18n="fGeo">Geopolítica</button>
+            <button type="button" class="filter-pill" data-filter="macro" role="tab" aria-selected="false" data-i18n="fMacro">Macroeconomía</button>
+            <button type="button" class="filter-pill" data-filter="energy" role="tab" aria-selected="false" data-i18n="fEnergy">Energía &amp; Comercio</button>
+            <button type="button" class="filter-pill" data-filter="monetary" role="tab" aria-selected="false" data-i18n="fMoney">Orden Monetario</button>
+          </div>
+        </div>
+
+        <div class="dispatches-grid" id="dispatches-grid"></div>
+      </div>
+    </section>
+
+    <!-- ASYMMETRIC BENTO: The Reynard Framework & Signal Architecture -->
+    <section class="section" id="bento">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="mono-xs gold-text" data-i18n="bentoKicker">ARQUITECTURA ANALÍTICA</span>
+            <h2 class="section-title" data-i18n="bentoTitle">El Método @lordreynard</h2>
+          </div>
+          <p class="section-desc" data-i18n="bentoDesc">
+            Los algoritmos arbitran titulares en milisegundos, pero rara vez descuentan fracturas lentas en balances fiscales, física energética y alianzas de seguridad.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-card--wide spotlight-card reveal">
+            <div class="bento-card__top">
+              <span class="mono-xs gold-text">01 / REALISMO DE BALANZA DE PAGOS</span>
+              <span class="mono-xs muted">SIGNAL DEPTH: 94%</span>
+            </div>
+            <h3 data-i18n="b1Title">Toda ambición geopolítica choca contra una restricción contable.</h3>
+            <p data-i18n="b1Body">
+              Analizamos calendarios de vencimiento de deuda, superávits por cuenta corriente y ahorro doméstico para distinguir qué potencias pueden financiar reindustrialización y defensa sin desanclar su moneda.
+            </p>
+            <svg class="sparkline" viewBox="0 0 380 56" fill="none" aria-hidden="true">
+              <path d="M2 46 C42 42, 68 30, 108 34 C148 38, 174 16, 218 22 C262 28, 300 8, 378 12" stroke="url(#sparkGold)" stroke-width="2" />
+              <circle cx="378" cy="12" r="3.5" fill="#E4C47C" />
+              <defs>
+                <linearGradient id="sparkGold" x1="0" y1="0" x2="380" y2="0" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#E4C47C" stop-opacity="0.15" />
+                  <stop offset="1" stop-color="#E4C47C" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </article>
+
+          <article class="bento-card spotlight-card reveal reveal--delay-1">
+            <span class="mono-xs crimson-text">02 / FÍSICA &amp; CHOKEPOINTS</span>
+            <h3 data-i18n="b2Title">Geografía real antes que narrativa financiera.</h3>
+            <p data-i18n="b2Body">
+              Transformadores de red, cobre refinado, capacidad de licuefacción de GNL y primas marítimas de riesgo de guerra son los verdaderos indicadores adelantados de inflación estructural.
+            </p>
+          </article>
+
+          <article class="bento-card spotlight-card reveal reveal--delay-2">
+            <span class="mono-xs gold-text">03 / INCENTIVOS MONETARIOS</span>
+            <h3 data-i18n="b3Title">Rieles de liquidación y colateral neutral.</h3>
+            <p data-i18n="b3Body">
+              Seguimiento trimestral a bancos centrales, acumulación soberana de oro físico, líneas swap bilaterales y cómo la política industrial redefine el precio del capital a largo plazo.
+            </p>
+          </article>
+
+          <article class="bento-card bento-card--wide spotlight-card reveal reveal--delay-1">
+            <div class="bento-quote">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <blockquote data-i18n="bQuote">
+                En ciclos de transición hegemónica, el riesgo más caro no es la volatilidad de corto plazo: es extrapolar linealmente las reglas institucionales de la década anterior.
+              </blockquote>
+              <cite class="mono-xs gold-text">— @LORDREYNARD · NOTA DE ESTRATEGIA</cite>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVISORY & PRIVATE BRIEFINGS + NEWSLETTER -->
+    <section class="section" id="advisory">
+      <div class="container split-panel">
+        <!-- Newsletter Spotlight Card -->
+        <div class="subscribe-card spotlight-card reveal" id="subscribe">
+          <span class="mono-xs gold-text" data-i18n="subKicker">THE WEEKLY REYNARD BRIEF</span>
+          <h2 class="subscribe-card__title" data-i18n="subTitle">Un despacho riguroso cada domingo. Cero ruido.</h2>
+          <p class="subscribe-card__lead" data-i18n="subLead">
+            Recibe tesis falsables sobre macroeconomía soberana, energía, tipos de cambio y tableros de riesgo geopolítico directamente en tu bandeja.
+          </p>
+
+          <form id="subscribe-form" class="glass-form" novalidate>
+            <div class="inline-input">
+              <label for="sub-email" class="sr-only">Correo electrónico</label>
+              <input type="email" id="sub-email" placeholder="nombre@institucion.com" autocomplete="email" required />
+              <button type="submit" class="btn btn--gold magnetic" data-i18n="ctaSubscribe">Suscribirse</button>
+            </div>
+            <div class="cadence-row">
+              <label class="cadence-opt">
+                <input type="radio" name="cadence" value="weekly" checked />
+                <span data-i18n="optWeekly">Edición Dominical</span>
+              </label>
+              <label class="cadence-opt">
+                <input type="radio" name="cadence" value="flash" />
+                <span data-i18n="optFlash">Dominical + Alertas Flash</span>
+              </label>
+            </div>
+            <p class="form-msg" id="subscribe-msg" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="social-links">
+            <a href="https://x.com/lordreynard" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <span>X / @lordreynard</span> ↗
+            </a>
+            <a href="#dispatches" class="social-chip">
+              <span data-i18n="chipArchive">Archivo Completo</span> →
+            </a>
+          </div>
+        </div>
+
+        <!-- Private Briefing Form -->
+        <div class="briefing-card spotlight-card reveal reveal--delay-1">
+          <span class="mono-xs crimson-text" data-i18n="advKicker">CONFERENCIAS &amp; COMITÉS DE INVERSIÓN</span>
+          <h3 class="briefing-card__title" data-i18n="advTitle">Solicitar Briefing Privado</h3>
+          <form id="advisory-form" class="glass-form" novalidate>
+            <div class="field-grid">
+              <div class="field">
+                <label for="adv-name" data-i18n="lblName">Nombre</label>
+                <input type="text" id="adv-name" placeholder="Alejandro Mendoza" required />
+              </div>
+              <div class="field">
+                <label for="adv-email" data-i18n="lblEmail">Email corporativo</label>
+                <input type="email" id="adv-email" placeholder="alejandro@fondo.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="adv-type" data-i18n="lblType">Tipo de sesión</label>
+              <select id="adv-type">
+                <option value="Comité de Inversión">Briefing para Comité de Inversión</option>
+                <option value="Taller Geopolítico">Taller de Escenarios Geopolíticos</option>
+                <option value="Keynote / Media">Keynote, Podcast o Prensa</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="adv-notes" data-i18n="lblScope">Regiones o temas prioritarios</label>
+              <textarea id="adv-notes" rows="3" placeholder="Ej. Riesgo soberano LatAm/Europa, energía 2027, estrategia FX..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--glass btn--full magnetic" data-i18n="advBtn">Enviar solicitud</button>
+            <p class="form-msg" id="advisory-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Luxury Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand__name">@lordreynard</span>
+        <p class="footer-disclaimer" data-i18n="footerNote">
+          Investigación independiente en economía y geopolítica. Contenido estrictamente informativo y analítico; no constituye asesoramiento financiero regulado.
+        </p>
+      </div>
+      <div class="footer-meta mono-xs muted">
+        <span>© 2026 @LORDREYNARD</span>
+        <a href="#top" data-i18n="backTop">VOLVER ARRIBA ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Dispatch Reader Drawer -->
+  <div class="drawer-backdrop" id="reader-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="drawer-panel">
+      <div class="drawer-progress" id="drawer-progress"></div>
+      <div class="drawer-head">
+        <span class="mono-xs gold-text" id="reader-cat">MACROECONOMÍA</span>
+        <div class="drawer-head__right">
+          <button type="button" class="pill-control" id="copy-link-btn">Copiar enlace</button>
+          <button type="button" class="drawer-close" id="reader-close" aria-label="Cerrar lectura">&times;</button>
+        </div>
+      </div>
+      <article class="drawer-body" id="drawer-scroll">
+        <div class="mono-xs muted" id="reader-meta">DIC 2026 · 8 MIN LECTURA</div>
+        <h2 class="drawer-title" id="reader-title"></h2>
+        <p class="drawer-dek" id="reader-dek"></p>
+        <div class="drawer-takeaways" id="reader-takeaways"></div>
+        <div class="drawer-prose" id="reader-prose"></div>
+      </article>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
