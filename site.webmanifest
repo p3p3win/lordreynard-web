@@ -1,0 +1,16 @@
+{
+  "name": "@lordreynard — Economía y Geopolítica",
+  "short_name": "@lordreynard",
+  "description": "Inteligencia macroeconómica y análisis geopolítico independiente.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090D",
+  "theme_color": "#07090D",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
